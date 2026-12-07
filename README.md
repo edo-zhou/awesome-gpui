@@ -119,6 +119,7 @@ Do not combine these examples in one application unless a facade explicitly sele
 | [SQLly](https://sqlly.app/) | Cross-platform SQL client with IntelliSense and schema intelligence for PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, DuckDB, Redis and more. | Published crates.io [`gpui-pre 0.3.9`](https://crates.io/crates/gpui-pre/0.3.9) plus `gpui-component 0.7`; closed source. |
 | [Pi GPUI](https://github.com/bytesbay/pi-gpui) | Native desktop app for the pi coding agent (macOS for now): sessions in a sidebar, session tree, inline extension questions, plugins in any language. | Official crates.io `gpui 0.2.2` (exact pin, `runtime_shaders`). |
 | [NearWord](https://nearword.app/?utm_source=awesome_gpui) | Desktop dictionary. Point at any word on screen, even in a game or a scanned PDF, and see what it means right next to it. Mac and Windows. | [`grishy/gpui-kit`](https://github.com/grishy/gpui-kit), a fork of `gpui-pre`. Closed source. |
+| [Arcade Music Editor](https://github.com/faithleysath/arcade-music-editor) | Native GPU-accelerated rhythm game chart editor for 8-key circular and 6-key hexagonal radial arcade layouts, with waveform timeline, lock-free Symphonia/cpal audio engine, BPM analyzer, and `.arcproj` archives. | Official crates.io `gpui =0.2.2` (`runtime_shaders`); MIT licensed. |
 
 ## Blog posts
 
