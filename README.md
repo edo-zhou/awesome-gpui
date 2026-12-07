@@ -118,6 +118,7 @@ Do not combine these examples in one application unless a facade explicitly sele
 | [PoE2 Oracle](https://github.com/mttzzz/poe2-oracle) | Free price checker and XP overlay for Path of Exile 2 on Windows. | Official Zed Git `gpui` and `gpui_platform`, both pinned to [`b54cc1d`](https://github.com/zed-industries/zed/commit/b54cc1d0acc8fe3f7581721ee1195516e7581f9d); package manifest `0.2.2`. |
 | [SQLly](https://sqlly.app/) | Cross-platform SQL client with IntelliSense and schema intelligence for PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, DuckDB, Redis and more. | Published crates.io [`gpui-pre 0.3.9`](https://crates.io/crates/gpui-pre/0.3.9) plus `gpui-component 0.7`; closed source. |
 | [Pi GPUI](https://github.com/bytesbay/pi-gpui) | Native desktop app for the pi coding agent (macOS for now): sessions in a sidebar, session tree, inline extension questions, plugins in any language. | Official crates.io `gpui 0.2.2` (exact pin, `runtime_shaders`). |
+| [NearWord](https://nearword.app/?utm_source=awesome_gpui) | Desktop dictionary. Point at any word on screen, even in a game or a scanned PDF, and see what it means right next to it. Mac and Windows. | [`grishy/gpui-kit`](https://github.com/grishy/gpui-kit), a fork of `gpui-pre`. Closed source. |
 
 ## Blog posts
 
