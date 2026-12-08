@@ -60,6 +60,7 @@ create-gpui-app --name my-app
 | [Bezel](https://github.com/crabtalk/bezel) | Fast-moving, SwiftUI-lean component framework with editors, terminal, charts, WebView, canvas, and environment-driven styling. | Latest release `0.2.12`; current `main` is `0.2.17` and uses its own `bezel-gpui 0.3.19` fork family. |
 | [adabraka-ui](https://github.com/Augani/adabraka-ui) | shadcn-inspired desktop component library with 80+ components. The upstream ecosystem currently marks it dormant. | `adabraka-ui 0.3.9`; depends on the `adabraka-gpui 0.5` fork (lockfile resolves `0.5.1`). |
 | [GPUIX](https://github.com/remorses/gpuix) | React and Solid renderers for GPUI through Node-API, without Electron or a WebView. | `@gpuix/react`, `@gpuix/solid`, and native package `0.10.0`; uses the `remorses/zed` `gpuix` submodule at [`2565b8a`](https://github.com/remorses/zed/commit/2565b8a3e33537c3d3f56d0d45f11e50a17e512d). Adapter and native package versions must match. |
+| [gpui-scroll](https://github.com/altobellidardo/gpui-scroll) | Smooth wheel scrolling, customizable overlay/reserved scrollbars (`ScrollableExt`), scroll-driven timelines, and `f64` Fenwick-tree variable-height virtualization (`VirtualList`), with a zero-dependency headless core and [live WASM demos](https://gpui-scroll.altobellidardo.workers.dev). | [`1.0.0`](https://github.com/altobellidardo/gpui-scroll/releases/tag/v1.0.0); targets official `gpui 0.2.2` (`default-features = false` compiles the core without GPUI). |
 
 ## Application infrastructure and platforms
 
