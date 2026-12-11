@@ -67,6 +67,7 @@ create-gpui-app --name my-app
 | --- | --- | --- |
 | [gpui-router](https://github.com/justjavac/gpui-router) | 参考 React Router 的嵌套、动态、通配符及每窗口独立路由。 | [`0.7.0`](https://github.com/justjavac/gpui-router/releases/tag/v0.7.0)；默认使用官方 `gpui 0.2.1`，也可选择 `gpui-pre 0.3.6`。两种后端只能选一个。 |
 | [gpui-mobile](https://github.com/itsbalamurali/gpui-mobile) | 实验性的 iOS 与 Android `gpui::Platform` 实现。 | 无 Release；crate `0.1.0`。把官方 Zed GPUI 固定为 [`5688167`](https://github.com/zed-industries/zed/commit/5688167d224b5eca54875d49afb8bfd73a07915a)。许可证为 AGPL-3.0。 |
+| [Parallax](https://github.com/xuckless/parallax) | 把 GPUI 应用带到 Android、iOS、Web 和触屏设备上，并持续跟进官方 GPUI。加入从 Flutter 移植的触控、滚动物理和文本输入，全部带动效的现成组件，类 CSS 样式，自定义 WGSL 着色器，毛玻璃与 HDR，嵌在 GPUI 界面下的原生视图，系统原生对话框与选择器，全平台无障碍，以及 `cargo-parallax` 构建工具。 | [`0.8.0`](https://crates.io/crates/parallax/0.8.0)；依赖自己的 `parallax-gpui` fork 系列：官方 [`zed-industries/gpui@322df1c`](https://github.com/zed-industries/gpui/commit/322df1c5c83ffd2ab020cf239ba03cffff71e34e) 加上 Parallax 的补丁。应用只依赖 `parallax` 门面 crate，它以 `parallax::gpui` 重新导出 GPUI。许可证为 Apache-2.0。 |
 
 ## 教程
 
