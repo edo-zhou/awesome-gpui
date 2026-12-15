@@ -121,6 +121,7 @@ gpui_platform = { git = "https://github.com/zed-industries/zed", rev = "56934ec0
 | [NearWord](https://nearword.app/?utm_source=awesome_gpui) | 桌面词典。指向屏幕上的任意单词，即使在游戏或扫描版 PDF 中，也能在旁边直接看到释义。支持 Mac 和 Windows。 | [`grishy/gpui-kit`](https://github.com/grishy/gpui-kit)，`gpui-pre` 的 fork。闭源。 |
 | [Arcade Music Editor](https://github.com/faithleysath/arcade-music-editor) | 支持 8 键圆形与 6 键六边形径向预览的原生 GPU 加速街机音游谱面编辑器，内置立体声波形时间线、无锁 Symphonia/cpal 音频引擎、BPM 测速与 `.arcproj` 工程包。 | 官方 crates.io `gpui =0.2.2`（`runtime_shaders`）；MIT 开源。 |
 | [Clickless](https://github.com/smresponsibilities/clickless) | Rust 编写的键盘驱动指针导航：两字母屏幕网格、Vi 风格 H/J/K/L 自由移动、底层操作系统钩子；Windows 为主，Linux 与 macOS 为实验性支持。 | crates.io 发布版 `gpui-kit 0.6.6`，另用 `gpui-component 0.6.6` 构建设置与实践界面；指针运行时本身使用原生操作系统钩子。 |
+| [NuPrint](https://github.com/wapenshaw/nuprint) | 在 Windows、macOS 和 Linux 上把便签、图片和 PDF 页面打印到便携蓝牙热敏打印机，并提供逐点精确的纸张预览。 | crates.io 发布版 `gpui-kit 0.13.0`（默认 `gpui-pre 0.3.16` 后端），另用 `gpui-component 0.13.0`；MIT 许可。 |
 
 ## 博客文章
 
