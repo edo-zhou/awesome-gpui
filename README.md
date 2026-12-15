@@ -121,6 +121,7 @@ Do not combine these examples in one application unless a facade explicitly sele
 | [NearWord](https://nearword.app/?utm_source=awesome_gpui) | Desktop dictionary. Point at any word on screen, even in a game or a scanned PDF, and see what it means right next to it. Mac and Windows. | [`grishy/gpui-kit`](https://github.com/grishy/gpui-kit), a fork of `gpui-pre`. Closed source. |
 | [Arcade Music Editor](https://github.com/faithleysath/arcade-music-editor) | Native GPU-accelerated rhythm game chart editor for 8-key circular and 6-key hexagonal radial arcade layouts, with waveform timeline, lock-free Symphonia/cpal audio engine, BPM analyzer, and `.arcproj` archives. | Official crates.io `gpui =0.2.2` (`runtime_shaders`); MIT licensed. |
 | [Clickless](https://github.com/smresponsibilities/clickless) | Keyboard-driven pointer navigation in Rust: two-letter screen grids, Vi-style H/J/K/L free movement, low-level OS hooks; Windows primary, Linux and macOS experimental. | Official crates.io `gpui-kit 0.6.6` plus `gpui-component 0.6.6` for the settings and practice UI; the pointer runtime itself uses native OS hooks. |
+| [NuPrint](https://github.com/wapenshaw/nuprint) | Prints notes, pictures and PDF pages to pocket Bluetooth thermal printers from Windows, macOS and Linux, with an exact dot-for-dot paper preview. | Official crates.io `gpui-kit 0.13.0` (default `gpui-pre 0.3.16` backend) plus `gpui-component 0.13.0`; MIT licensed. |
 
 ## Blog posts
 
