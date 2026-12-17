@@ -67,6 +67,7 @@ create-gpui-app --name my-app
 | --- | --- | --- |
 | [gpui-router](https://github.com/justjavac/gpui-router) | Nested, dynamic, wildcard, and per-window routing inspired by React Router. | [`0.7.0`](https://github.com/justjavac/gpui-router/releases/tag/v0.7.0); defaults to official `gpui 0.2.1`, or optionally `gpui-pre 0.3.6`. Select exactly one backend. |
 | [gpui-mobile](https://github.com/itsbalamurali/gpui-mobile) | Experimental iOS and Android implementation of `gpui::Platform`. | No release; crate `0.1.0`. Pins official Zed GPUI to [`5688167`](https://github.com/zed-industries/zed/commit/5688167d224b5eca54875d49afb8bfd73a07915a). AGPL-3.0 licensed. |
+| [Parallax](https://github.com/xuckless/parallax) | Takes GPUI apps to Android, iOS, the web and touchscreens, and keeps up with official GPUI. Adds touch, scroll physics and text input ported from Flutter, ready-made widgets that all animate, CSS-like styling, custom WGSL shaders, glass and HDR, native views under the GPUI UI, the OS's own dialogs and pickers, accessibility on every target, and a `cargo-parallax` build CLI. | [`0.8.0`](https://crates.io/crates/parallax/0.8.0); depends on its own `parallax-gpui` fork family: official [`zed-industries/gpui@322df1c`](https://github.com/zed-industries/gpui/commit/322df1c5c83ffd2ab020cf239ba03cffff71e34e) plus Parallax's patches. Apps depend on the `parallax` facade only, which re-exports it as `parallax::gpui`. Apache-2.0 licensed. |
 
 ## Tutorials
 
