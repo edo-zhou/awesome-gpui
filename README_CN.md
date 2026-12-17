@@ -60,6 +60,7 @@ create-gpui-app --name my-app
 | [Bezel](https://github.com/crabtalk/bezel) | 快速演进、偏 SwiftUI 风格的组件框架，包含编辑器、终端、图表、WebView、canvas 和环境样式。 | 最新 Release `0.2.12`；当前 `main` 为 `0.2.17`，使用自己的 `bezel-gpui 0.3.19` fork 家族。 |
 | [adabraka-ui](https://github.com/Augani/adabraka-ui) | 受 shadcn 启发、包含 80+ 个组件的桌面组件库；上游生态目前将其标为 dormant。 | `adabraka-ui 0.3.9`；依赖 `adabraka-gpui 0.5` fork，锁文件解析为 `0.5.1`。 |
 | [GPUIX](https://github.com/remorses/gpuix) | 通过 Node-API 把 React 和 Solid renderer 接到 GPUI，不依赖 Electron 或 WebView。 | `@gpuix/react`、`@gpuix/solid` 与 native package 均为 `0.10.0`；使用 `remorses/zed` 的 `gpuix` 子模块提交 [`2565b8a`](https://github.com/remorses/zed/commit/2565b8a3e33537c3d3f56d0d45f11e50a17e512d)。Adapter 与 native package 必须同版本。 |
+| [gpui-hero](https://github.com/aimen08/gpui-hero) | HeroUI v3 风格的组件库：70+ 个组件（表单、浮层、日期与颜色选择器、表格、菜单、Toast），以及迷你走势图、折线图和环形图，支持亮色与暗色主题。 | 通过 Git 依赖引入（尚未发布到 crates.io）；基于 crates.io 上官方的 [`gpui 0.2.2`](https://crates.io/crates/gpui/0.2.2)。 |
 
 ## 应用基础设施与平台
 
