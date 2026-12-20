@@ -127,6 +127,8 @@ gpui_platform = { git = "https://github.com/zed-industries/zed", rev = "56934ec0
 | [NuPrint](https://github.com/wapenshaw/nuprint) | 在 Windows、macOS 和 Linux 上把便签、图片和 PDF 页面打印到便携蓝牙热敏打印机，并提供逐点精确的纸张预览。 | crates.io 发布版 `gpui-kit 0.13.0`（默认 `gpui-pre 0.3.16` 后端），另用 `gpui-component 0.13.0`；MIT 许可。 |
 | [KChess](https://github.com/ketansingrole/KChess) | 适用于 macOS、Windows 和 Linux 的桌面国际象棋应用：与 Stockfish 对弈或在 Lichess 上下棋，用 Stockfish 复盘对局，并通过谜题训练。 | GPUI Kit `=1.0.0`（crates.io），patch 为 vendored 的官方 `gpui 0.3.0` 与 `gpui-component 1.0.0`，附有文档说明的 KChess 补丁（[`vendor/`](https://github.com/ketansingrole/KChess/tree/main/vendor)）。 |
 | [tether](https://github.com/p1e2r/tether) | 自托管的远程桌面，RustDesk 的替代品，支持 macOS、Windows 和 Linux，带网页控制台、用户账户和单点登录；MIT 许可。 | 官方 crates.io `gpui 0.3.0`，加上 `gpui-kit 1.0.0` 和 `gpui-kit-material 0.7`。 |
+| [BoltTorrent](https://github.com/Piwqust/BoltTorrent) | 开源的 Windows 与 macOS BitTorrent 客户端：基于 rqbit 的引擎，两种界面可选（大数字看板或 qBittorrent 风格的表格），兼容 qBittorrent 的 Web UI 与 WebAPI，另有 RSS 与搜索。 | crates.io 发布版 `gpui-kit 1.0.0`（默认特性），由其引入官方 crates.io `gpui 0.3.0` 与 `gpui_platform 0.3.0`；Apache-2.0 开源。 |
+| [DeepL Rust](https://github.com/Piwqust/deepl-rust) | 非官方的 DeepL 桌面客户端，以 Windows 为主，另有 macOS（测试版）与 Linux 构建：翻译、DeepL Write、文档翻译、Ctrl+C+C 弹窗以及截取屏幕区域翻译，使用你自己的 DeepL 账号登录（无需 API key）。 | crates.io 发布版 `gpui-kit 0.12.0`，基于 `gpui-pre 0.3.15`（macOS 上启用 `runtime_shaders`）；`gpui-pre-windows 0.3.15` 以 vendored 方式通过 `[patch.crates-io]` 打补丁，使 `GPUI_RENDERER=software` 选用 WARP，改动说明见 [`vendor/README.md`](https://github.com/Piwqust/deepl-rust/blob/main/vendor/README.md)。MIT 开源。 |
 
 ## 博客文章
 
