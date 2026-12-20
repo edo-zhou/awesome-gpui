@@ -126,6 +126,7 @@ gpui_platform = { git = "https://github.com/zed-industries/zed", rev = "56934ec0
 | [Glint](https://github.com/shadijhade/glint) | 免费开源的 Windows 文件管理器：毫秒级打开文件夹，列表中直接显示每个文件夹的大小，基于 NTFS 主文件表的即时搜索，一个搜索框同时搜索文件名和内容，并支持快速预览。 | vendored 的 crates.io 版 `gpui-pre 0.3.12` 与 `gpui-pre-windows 0.3.12`，另有来自 `gpui-kit 0.9.1` 的 `gpui-base 0.9.1` 与 `gpui-component 0.9.1`，均通过 `[patch.crates-io]` 打补丁；每处改动及其原因见 [`docs/gpui/VENDOR.md`](https://github.com/shadijhade/glint/blob/master/docs/gpui/VENDOR.md)。 |
 | [NuPrint](https://github.com/wapenshaw/nuprint) | 在 Windows、macOS 和 Linux 上把便签、图片和 PDF 页面打印到便携蓝牙热敏打印机，并提供逐点精确的纸张预览。 | crates.io 发布版 `gpui-kit 0.13.0`（默认 `gpui-pre 0.3.16` 后端），另用 `gpui-component 0.13.0`；MIT 许可。 |
 | [KChess](https://github.com/ketansingrole/KChess) | 适用于 macOS、Windows 和 Linux 的桌面国际象棋应用：与 Stockfish 对弈或在 Lichess 上下棋，用 Stockfish 复盘对局，并通过谜题训练。 | GPUI Kit `=1.0.0`（crates.io），patch 为 vendored 的官方 `gpui 0.3.0` 与 `gpui-component 1.0.0`，附有文档说明的 KChess 补丁（[`vendor/`](https://github.com/ketansingrole/KChess/tree/main/vendor)）。 |
+| [tether](https://github.com/p1e2r/tether) | 自托管的远程桌面，RustDesk 的替代品，支持 macOS、Windows 和 Linux，带网页控制台、用户账户和单点登录；MIT 许可。 | 官方 crates.io `gpui 0.3.0`，加上 `gpui-kit 1.0.0` 和 `gpui-kit-material 0.7`。 |
 
 ## 博客文章
 
