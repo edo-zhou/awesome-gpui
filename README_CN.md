@@ -124,6 +124,7 @@ gpui_platform = { git = "https://github.com/zed-industries/zed", rev = "56934ec0
 | [Arcade Music Editor](https://github.com/faithleysath/arcade-music-editor) | 支持 8 键圆形与 6 键六边形径向预览的原生 GPU 加速街机音游谱面编辑器，内置立体声波形时间线、无锁 Symphonia/cpal 音频引擎、BPM 测速与 `.arcproj` 工程包。 | 官方 crates.io `gpui =0.2.2`（`runtime_shaders`）；MIT 开源。 |
 | [Clickless](https://github.com/smresponsibilities/clickless) | Rust 编写的键盘驱动指针导航：两字母屏幕网格、Vi 风格 H/J/K/L 自由移动、底层操作系统钩子；Windows 为主，Linux 与 macOS 为实验性支持。 | crates.io 发布版 `gpui-kit 0.6.6`，另用 `gpui-component 0.6.6` 构建设置与实践界面；指针运行时本身使用原生操作系统钩子。 |
 | [Glint](https://github.com/shadijhade/glint) | 免费开源的 Windows 文件管理器：毫秒级打开文件夹，列表中直接显示每个文件夹的大小，基于 NTFS 主文件表的即时搜索，一个搜索框同时搜索文件名和内容，并支持快速预览。 | vendored 的 crates.io 版 `gpui-pre 0.3.12` 与 `gpui-pre-windows 0.3.12`，另有来自 `gpui-kit 0.9.1` 的 `gpui-base 0.9.1` 与 `gpui-component 0.9.1`，均通过 `[patch.crates-io]` 打补丁；每处改动及其原因见 [`docs/gpui/VENDOR.md`](https://github.com/shadijhade/glint/blob/master/docs/gpui/VENDOR.md)。 |
+| [NuPrint](https://github.com/wapenshaw/nuprint) | 在 Windows、macOS 和 Linux 上把便签、图片和 PDF 页面打印到便携蓝牙热敏打印机，并提供逐点精确的纸张预览。 | crates.io 发布版 `gpui-kit 0.13.0`（默认 `gpui-pre 0.3.16` 后端），另用 `gpui-component 0.13.0`；MIT 许可。 |
 
 ## 博客文章
 
