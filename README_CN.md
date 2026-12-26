@@ -133,6 +133,7 @@ gpui_platform = { git = "https://github.com/zed-industries/zed", rev = "56934ec0
 | [BoltTorrent](https://github.com/Piwqust/BoltTorrent) | 开源的 Windows 与 macOS BitTorrent 客户端：基于 rqbit 的引擎，两种界面可选（大数字看板或 qBittorrent 风格的表格），兼容 qBittorrent 的 Web UI 与 WebAPI，另有 RSS 与搜索。 | crates.io 发布版 `gpui-kit 1.0.0`（默认特性），由其引入官方 crates.io `gpui 0.3.0` 与 `gpui_platform 0.3.0`；Apache-2.0 开源。 |
 | [DeepL Rust](https://github.com/Piwqust/deepl-rust) | 非官方的 DeepL 桌面客户端，以 Windows 为主，另有 macOS（测试版）与 Linux 构建：翻译、DeepL Write、文档翻译、Ctrl+C+C 弹窗以及截取屏幕区域翻译，使用你自己的 DeepL 账号登录（无需 API key）。 | crates.io 发布版 `gpui-kit 0.12.0`，基于 `gpui-pre 0.3.15`（macOS 上启用 `runtime_shaders`）；`gpui-pre-windows 0.3.15` 以 vendored 方式通过 `[patch.crates-io]` 打补丁，使 `GPUI_RENDERER=software` 选用 WARP，改动说明见 [`vendor/README.md`](https://github.com/Piwqust/deepl-rust/blob/main/vendor/README.md)。MIT 开源。 |
 | [YAMS Analyzer](https://github.com/Leonezz/media-server/tree/master/analyzer/gpui) | 在 macOS 和 Linux 上分析录制文件与直播流，对照参考帧和时间戳，从编码字段追到原始比特。 | [`gpui-kit 0.13.0`](https://github.com/Leonezz/media-server/blob/de9b6ca96c5779d23fd5c84947f2192f98e8f9e0/Cargo.toml#L149) 使用 `gpui-pre 0.3.16`，通过 `component` 特性引入 `gpui-component`。 |
+| [Ugot](https://github.com/WizenPainter/ugot) | 免费开源的 macOS 邮件客户端（Windows 和 Linux 为测试版）：将 Gmail、Outlook、iCloud 和任意 IMAP 账户集中在一个收件箱，以键盘操作为主。 | 官方 crates.io `gpui 0.3.0` 与 `gpui-kit 1.1.0`；AGPL-3.0 许可。 |
 
 ## 博客文章
 
